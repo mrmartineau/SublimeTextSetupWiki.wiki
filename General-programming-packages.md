@@ -52,3 +52,9 @@ Dead-simple alignment of multi-line selections and multiple selections.
 
 ### Keybinding
 `ctrl+alt+a` on Windows and Linux, or `cmd+ctrl+a` on OS X.
+
+
+## v. <a name="editorconfig"></a> [EditorConfig](http://editorconfig.org/)
+**Install through Package Control**
+
+EditorConfig helps developers define and maintain consistent coding styles between different editors and IDEs. The EditorConfig project consists of a file format for defining coding styles and a collection of text editor plugins that enable editors to read the file format and adhere to defined styles. EditorConfig files are easily readibly and they work nicely with version control systems.
