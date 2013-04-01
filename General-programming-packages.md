@@ -1,4 +1,5 @@
 # [Inc-Dec-Values](https://github.com/rmaksim/Sublime-Text-2-Inc-Dec-Value)
+
 By [rmaksim](https://github.com/rmaksim/) - **Install through Package Control**
 
 Increase / decrease of numbers (integer and fractional), dates, hex color values, opposite relations or cycled enumerations on the configured value and a bonus - string actions (upper, lower, capitalize).
