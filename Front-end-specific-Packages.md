@@ -1,4 +1,4 @@
-Below is a list of all the good packages 
+Below is a list of all the good packages for front-end development
 
 # [Emmet](http://docs.emmet.io/)
 By [Sergey Chikuyonok](https://github.com/sergeche) - **Install through Package Control**
