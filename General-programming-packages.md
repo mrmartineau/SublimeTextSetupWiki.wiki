@@ -46,7 +46,7 @@ Select text and drag it around, or setup a text tunnel to move code from one loc
 
 ***
 
-# Auto Semi-colon](https://github.com/LewisW/SublimeAutoSemiColon)
+# [Auto Semi-colon](https://github.com/LewisW/SublimeAutoSemiColon)
 By [Lewis Wright](http://allwrightythen.com/) - **Install through Package Control**
 
 Automatically moves a semi-colon to the outside of the last bracket when pressed inside. This is great when used in LESS mixins or javascript functions. Its a small but very useful package.
