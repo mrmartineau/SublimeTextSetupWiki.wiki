@@ -17,7 +17,7 @@ Emmet (previously known as Zen Coding) is a web-developer’s toolkit that can g
 # [SublimeLinter](http://github.com/Kronuz/SublimeLinter)
 By [Germán M. Bravo](http://github.com/Kronuz/) - **Install through Package Control**
 
-Inline lint highlighting for the Sublime Text 2 editor. **You're gonna want to disable the CSS Linting so copy any modified settings to `User/SublimeLinter.sublime-settings`.
+Inline lint highlighting for the Sublime Text 2 editor. **You're gonna want to disable the CSS Linting so copy any modified settings to `User/SublimeLinter.sublime-settings`**.
 
 [View/Download my settings](https://github.com/mrmartineau/SublimeTextSetup/blob/master/User/SublimeLinter.sublime-settings)
 
