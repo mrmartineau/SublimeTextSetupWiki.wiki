@@ -1,1 +1,0 @@
-View all [pages here](https://github.com/mrmartineau/SublimeTextSetup/wiki/_pages)

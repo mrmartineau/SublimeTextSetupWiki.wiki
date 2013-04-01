@@ -1,0 +1,9 @@
+## Enable people to get started with Sublime Text 2 much more quickly
+
+Package types:
+* [Essential packages](https://github.com/mrmartineau/SublimeTextSetup/wiki/Essential-packages)
+* [General programming packages](https://github.com/mrmartineau/SublimeTextSetup/wiki/General-programming-packages)
+* [Front end specific Packages](https://github.com/mrmartineau/SublimeTextSetup/wiki/Front-end-specific-Packages)
+* [Source control and FTP packages](https://github.com/mrmartineau/SublimeTextSetup/wiki/Source-control-and-FTP-packages)
+
+View all [pages here](https://github.com/mrmartineau/SublimeTextSetup/wiki/_pages)
