@@ -60,19 +60,13 @@ Fetch the latest version of remote files and zip packages.
 Type `fetch` into Command palette
 
 
-## viii. <a name="editorconfig"></a> [EditorConfig](http://editorconfig.org/)
-**Install through Package Control**
-
-EditorConfig helps developers define and maintain consistent coding styles between different editors and IDEs. The EditorConfig project consists of a file format for defining coding styles and a collection of text editor plugins that enable editors to read the file format and adhere to defined styles. EditorConfig files are easily readibly and they work nicely with version control systems.
-
-
-## ix. <a name="placeholders"></a> [Placeholders](https://github.com/mrmartineau/Placeholders)
+## viii. <a name="placeholders"></a> [Placeholders](https://github.com/mrmartineau/Placeholders)
 By [Zander Martineau](http://martineau.tv) - **Install through Package Control**
 
 Placeholder HTML & content (lorem ipsum) package for Sublime Text 2. Browse [the repository](https://github.com/mrmartineau/Placeholders) to see what snippets are included, usually the tabtrigger is the name of the snippet.
 
 
-## x. <a name="prefixr"></a> [Prefixr](http://wbond.net/sublime_packages/prefixr)
+## ix. <a name="prefixr"></a> [Prefixr](http://wbond.net/sublime_packages/prefixr)
 By [Will Bond](http://wbond.net/) - **Install through Package Control**
 
 Cross-browser CSS3 in seconds. This package runs CSS through the Prefixr.com API. [Nettuts+ introduction to Prefixr](http://net.tutsplus.com/articles/news/cross-browser-css-in-seconds-with-prefixr/)
@@ -82,22 +76,6 @@ Cross-browser CSS3 in seconds. This package runs CSS through the Prefixr.com API
 By [Monnoroch](https://github.com/Monnoroch/) - **Install through Package Control**
 
 ColorHighlighter underlays selected hexadecimal colorcodes (like "#FFFFFF") with their real color.
-
-
-## xi. <a name="gist"></a> [Gist](https://github.com/condemil/Gist)
-By [Dmitry Budaev](https://github.com/condemil/) - **Install through Package Control**
-
-Create new Gists from selected text & print existing Gists from Github.com. [Nettuts+ Sexy Code Snippet Management With Gists](http://net.tutsplus.com/tutorials/tools-and-tips/sexy-code-snippet-management-with-gists/).
-
-
-#### Installation options
-If you're using OS X and have a keychain entry for github.com, no configuration is needed. Otherwise, copy the `Gist.sublime-settings` file from Packages/Gist to Packages/User sub-directory and edit:
-
-`"username": ""` You need to enter your GitHub username here
-
-`"password": ""` You need to enter your GitHub password here
-
-`"https_proxy": http://user:pass@proxy:port` You can enter https proxy here. Format: "http://user:pass@proxy:port"
 
 
 ## xi. <a name="csscomb"></a> [CSS Comb](http://csscomb.com)
