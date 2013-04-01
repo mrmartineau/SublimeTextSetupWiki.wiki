@@ -1,7 +1,5 @@
 Below is a list of all the good packages 
 
-# <a name="frontend"></a>  Front-end-specific Packages
-
 ## i. <a name="emmet"></a> [Emmet](http://docs.emmet.io/)
 By [Sergey Chikuyonok](https://github.com/sergeche) - **Install through Package Control**
 
@@ -13,6 +11,9 @@ Emmet (previously known as Zen Coding) is a web-developer’s toolkit that can g
 `mb10` > `margin-bottom: 10px;`
 
 `d:b` > `display: block;`
+
+
+***
 
 
 ## ii. <a name="sublimelinter"></a> [SublimeLinter](http://github.com/Kronuz/SublimeLinter)
