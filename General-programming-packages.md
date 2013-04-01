@@ -1,5 +1,4 @@
-.
-# [Inc-Dec-Values](https://github.com/rmaksim/Sublime-Text-2-Inc-Dec-Value)
+ # [Inc-Dec-Values](https://github.com/rmaksim/Sublime-Text-2-Inc-Dec-Value)
 
 By [rmaksim](https://github.com/rmaksim/) - **Install through Package Control**
 
@@ -41,11 +40,14 @@ Select text and drag it around, or setup a text tunnel to move code from one loc
 { "keys": ["super+ctrl+right"], "command": "move_text_right" }
 ```
 
+***
+
 # Auto Semi-colon](https://github.com/LewisW/SublimeAutoSemiColon)
 By [Lewis Wright](http://allwrightythen.com/) - **Install through Package Control**
 
 Automatically moves a semi-colon to the outside of the last bracket when pressed inside. This is great when used in LESS mixins or javascript functions. Its a small but very useful package.
 
+***
 
 # Alignment](http://wbond.net/sublime_packages/alignment)
 By [Will Bond](http://wbond.net/) - **Install through Package Control**
@@ -55,6 +57,7 @@ Dead-simple alignment of multi-line selections and multiple selections.
 ### Keybinding
 `ctrl+alt+a` on Windows and Linux, or `cmd+ctrl+a` on OS X.
 
+***
 
 # [EditorConfig](http://editorconfig.org/)
 **Install through Package Control**
