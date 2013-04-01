@@ -1,6 +1,6 @@
-# <a name="essentials"></a> Essential Packages
+Packages for every Sublime install
 
-## i. <a name="package_control"></a> [Package Control](http://wbond.net/sublime_packages/package_control)
+# [Package Control](http://wbond.net/sublime_packages/package_control)
 By [Will Bond](http://wbond.net/)
 
 A full-featured package manager that helps discovering, installing, updating and removing packages for Sublime Text 2. It features an automatic upgrader and supports GitHub, BitBucket and a full channel/repository system.
@@ -26,7 +26,9 @@ To batch install other packages, a `Package Control.sublime-settings` file needs
 
 **I hope to get a build install script created to automate this process, if you are interested in helping out, please see this issue: https://github.com/mrmartineau/SublimeTextSetup/issues/3**
 
-## ii. <a name="movetext"></a> [Move Text](https://github.com/colinta/SublimeMoveText)
+***
+
+# [Move Text](https://github.com/colinta/SublimeMoveText)
 By [Colin Thomas-Arnold](http://colinta.com/) - **Install through Package Control**
 
 Select text and drag it around, or setup a text tunnel to move code from one location to another.
@@ -43,15 +45,18 @@ Select text and drag it around, or setup a text tunnel to move code from one loc
 { "keys": ["super+ctrl+right"], "command": "move_text_right" }
 ```
 
-## iii. <a name="sidebarenhancements"></a> [SideBarEnhancements](https://github.com/titoBouzout/SideBarEnhancements)
+***
+
+# [SideBarEnhancements](https://github.com/titoBouzout/SideBarEnhancements)
 By [Tito Bouzout](https://github.com/titoBouzout/) - **Install through Package Control**
 
 Sublime's native sidebar sucks, install this to improve it.
 
 [View/Download my settings](https://github.com/mrmartineau/SublimeTextSetup/blob/master/User/SideBarEnhancements/Open%20With/Side%20Bar.sublime-menu)
 
+***
 
-## iv. <a name="openrecent"></a> [Open Recent Files](https://github.com/spadgos/sublime-OpenRecentFiles)
+# [Open Recent Files](https://github.com/spadgos/sublime-OpenRecentFiles)
 By [Nick Fisher](https://github.com/spadgos/) - **Install through Package Control**
 
 A package which open the most recently closed files, in the same that Chrome does with tabs..
@@ -59,8 +64,9 @@ A package which open the most recently closed files, in the same that Chrome doe
 ### Keybinding
 `super+shift+t` Open recent file. Keep pressing to open more.
 
+***
 
-## v. <a name="advancednewfile"></a>[AdvancedNewFile](https://github.com/skuroda/Sublime-AdvancedNewFile)
+# [AdvancedNewFile](https://github.com/skuroda/Sublime-AdvancedNewFile)
 By [skuroda](https://github.com/xobb1t/) - **Install through Package Control**
 
 Easily & quickly create new files & folders. Nettuts+ have created a quick screencast for the plugin, [view it here](http://net.tutsplus.com/tutorials/tools-and-tips/lightning-fast-folder-and-file-creation-in-sublime-text-2/).
@@ -68,8 +74,9 @@ Easily & quickly create new files & folders. Nettuts+ have created a quick scree
 ### Keybinding
 `super+alt+n` Enter path for new file
 
+***
 
-## vi. <a name="gotorecent"></a> [GotoRecent](https://github.com/paccator/GotoRecent)
+# [GotoRecent](https://github.com/paccator/GotoRecent)
 By [paccator](https://github.com/paccator/) - **Install through Package Control**
 
 Sublime Text 2 plugin that adds a panel to reopen recently closed files.
