@@ -53,7 +53,7 @@ Automatically moves a semi-colon to the outside of the last bracket when pressed
 
 ***
 
-# Alignment](http://wbond.net/sublime_packages/alignment)
+# [Alignment](http://wbond.net/sublime_packages/alignment)
 By [Will Bond](http://wbond.net/) - **Install through Package Control**
 
 Dead-simple alignment of multi-line selections and multiple selections.
