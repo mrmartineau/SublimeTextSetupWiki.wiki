@@ -89,3 +89,8 @@ ColorHighlighter underlays selected hexadecimal colorcodes (like "#FFFFFF") with
 # [CSS Comb](http://csscomb.com)
 
 A tool for sorting CSS properties in specific order. This is really useful if you prefer to sort your CSS properties not alphabetically but by group.
+
+***
+
+### Suggestions, amendments or improvements
+If you think that I have missed an important package, made a mistake, or another packages has superseeded one on this list, I would love to know. Please create a [new issue](https://github.com/mrmartineau/SublimeTextSetup/issues/new) with a link to the new package.
