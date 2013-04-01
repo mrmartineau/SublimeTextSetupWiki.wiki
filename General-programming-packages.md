@@ -25,6 +25,8 @@ Increase / decrease of numbers (integer and fractional), dates, hex color values
 
 `super+alt+ctrl+up/down` Enumerate/cycle through the examples in the sublime-settings file (Example are days of the week, month names & CSS style properties - very handy)
 
+***
+
 # [Move Text](https://github.com/colinta/SublimeMoveText)
 By [Colin Thomas-Arnold](http://colinta.com/) - **Install through Package Control**
 
@@ -65,6 +67,8 @@ Dead-simple alignment of multi-line selections and multiple selections.
 **Install through Package Control**
 
 EditorConfig helps developers define and maintain consistent coding styles between different editors and IDEs. The EditorConfig project consists of a file format for defining coding styles and a collection of text editor plugins that enable editors to read the file format and adhere to defined styles. EditorConfig files are easily readibly and they work nicely with version control systems.
+
+***
 
 # [Gist](https://github.com/condemil/Gist)
 By [Dmitry Budaev](https://github.com/condemil/) - **Install through Package Control**
