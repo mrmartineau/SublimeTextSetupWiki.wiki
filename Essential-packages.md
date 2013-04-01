@@ -83,3 +83,5 @@ Sublime Text 2 plugin that adds a panel to reopen recently closed files.
 
 ### Keybinding
 `super+e` Open recent file by showing a panel
+
+***
