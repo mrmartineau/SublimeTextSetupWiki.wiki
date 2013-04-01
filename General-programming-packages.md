@@ -58,3 +58,18 @@ Dead-simple alignment of multi-line selections and multiple selections.
 **Install through Package Control**
 
 EditorConfig helps developers define and maintain consistent coding styles between different editors and IDEs. The EditorConfig project consists of a file format for defining coding styles and a collection of text editor plugins that enable editors to read the file format and adhere to defined styles. EditorConfig files are easily readibly and they work nicely with version control systems.
+
+## vi. <a name="gist"></a> [Gist](https://github.com/condemil/Gist)
+By [Dmitry Budaev](https://github.com/condemil/) - **Install through Package Control**
+
+Create new Gists from selected text & print existing Gists from Github.com. [Nettuts+ Sexy Code Snippet Management With Gists](http://net.tutsplus.com/tutorials/tools-and-tips/sexy-code-snippet-management-with-gists/).
+
+
+#### Installation options
+If you're using OS X and have a keychain entry for github.com, no configuration is needed. Otherwise, copy the `Gist.sublime-settings` file from Packages/Gist to Packages/User sub-directory and edit:
+
+`"username": ""` You need to enter your GitHub username here
+
+`"password": ""` You need to enter your GitHub password here
+
+`"https_proxy": http://user:pass@proxy:port` You can enter https proxy here. Format: "http://user:pass@proxy:port"
