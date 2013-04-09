@@ -87,5 +87,12 @@ If you're using OS X and have a keychain entry for github.com, no configuration 
 
 ***
 
+# [All Autocomplete](https://github.com/alienhard/SublimeAllAutocomplete)
+By [Adrian Lienhard](https://github.com/alienhard/) - **Install through Package Control**
+
+Extend Sublime Text 2 autocompletion to find matches in all open files of the current window 
+
+***
+
 ### Suggestions, amendments or improvements
 If you think that I have missed an important package, made a mistake, or another packages has superseeded one on this list, I would love to know. Please create a [new issue](https://github.com/mrmartineau/SublimeTextSetup/issues/new) with a link to the new package.
