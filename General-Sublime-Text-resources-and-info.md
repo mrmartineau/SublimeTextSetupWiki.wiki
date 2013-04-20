@@ -7,7 +7,7 @@
 * [Sublime Text 3 dev download](http://www.sublimetext.com/3dev)
 
 # Plugins/Packages
-* [Package Control registry](http://sublimetext.com/forum)
+* [Package Control registry](http://wbond.net/sublime_packages/community)
 * [Sublime Text 3 Compatible Packages](https://github.com/wbond/sublime_package_control/wiki/Sublime-Text-3-Compatible-Packages)
 
 # Tutorials/workflow
