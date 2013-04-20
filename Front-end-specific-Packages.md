@@ -92,5 +92,11 @@ A tool for sorting CSS properties in specific order. This is really useful if yo
 
 ***
 
+# [Sublime Grunt](https://github.com/tvooo/sublime-grunt)
+
+A Grunt plugin for Sublime Text. It expects to find a Grunt file (`grunt.js`) in an open folder. It displays a list of available Grunt tasks out of this grunt file. If it finds more than one, it first provides a list for selection.
+
+***
+
 ### Suggestions, amendments or improvements
 If you think that I have missed an important package, made a mistake, or another packages has superseeded one on this list, I would love to know. Please create a [new issue](https://github.com/mrmartineau/SublimeTextSetup/issues/new) with a link to the new package.
