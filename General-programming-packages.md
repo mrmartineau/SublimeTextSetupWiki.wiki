@@ -94,5 +94,12 @@ Extend Sublime Text 2 autocompletion to find matches in all open files of the cu
 
 ***
 
+# [MoveTab](https://github.com/SublimeText/MoveTab)
+By [Frédéric Massart](https://github.com/FMCorz) - **Install through Package Control**
+
+Plugin for to move tabs around.
+
+***
+
 ### Suggestions, amendments or improvements
 If you think that I have missed an important package, made a mistake, or another packages has superseeded one on this list, I would love to know. Please create a [new issue](https://github.com/mrmartineau/SublimeTextSetup/issues/new) with a link to the new package.
