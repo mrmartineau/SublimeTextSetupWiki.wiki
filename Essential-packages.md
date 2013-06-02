@@ -56,16 +56,6 @@ Sublime's native sidebar sucks, install this to improve it.
 
 ***
 
-# [Open Recent Files](https://github.com/spadgos/sublime-OpenRecentFiles)
-By [Nick Fisher](https://github.com/spadgos/) - **Install through Package Control**
-
-A package which open the most recently closed files, in the same that Chrome does with tabs..
-
-### Keybinding
-`super+shift+t` Open recent file. Keep pressing to open more.
-
-***
-
 # [AdvancedNewFile](https://github.com/skuroda/Sublime-AdvancedNewFile)
 By [skuroda](https://github.com/xobb1t/) - **Install through Package Control**
 
