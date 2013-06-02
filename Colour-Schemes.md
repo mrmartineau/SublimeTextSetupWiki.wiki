@@ -1,16 +1,12 @@
 Besides the default colour schemes that Sublime provides there are many 3rd party colour schemes that can easily be installed, here are some of the best colour schemes:
 
-# Colour Themes
-
 # [Tomorrow Theme](https://github.com/chriskempson/tomorrow-theme)
 By [Chris kempson](https://github.com/chriskempson/)
 
 ##### Tomorrow Night
 ![](https://github.com/ChrisKempson/Tomorrow-Theme/raw/master/Images/Tomorrow-Night.png)
-
 ##### Tomorrow
 ![](https://raw.github.com/ChrisKempson/Tomorrow-Theme/master/Images/Tomorrow.png)
-
 ##### Tomorrow Night Eighties
 ![](https://github.com/ChrisKempson/Tomorrow-Theme/raw/master/Images/Tomorrow-Night-Eighties.png)
 
@@ -18,21 +14,29 @@ By [Chris kempson](https://github.com/chriskempson/)
 
 ***
 
-# [Solarized]()
-By []()
+# [Solarized](http://ethanschoonover.com/solarized)
+By [Ethan Schoonover](http://ethanschoonover.com/)
 
-#### Dark theme
-![]()
+#### Theme
+![](http://ethanschoonover.com/solarized/img/solarized-vim.png)
 
 ##### Install through Package Control
 
 ***
 
-# []()
-By []()
+# [Colour Schemes](https://github.com/daylerees/colour-schemes)
+By [Dayl Rees](https://github.com/daylerees/)
 
-#### Dark theme
-![]()
+Dayl has created loads of different schemes, here are a few of them:
+
+##### FreshCut
+![](https://raw.github.com/daylerees/colour-schemes/master/screenshots/freshcut.png)
+
+##### Goldfish
+![](https://raw.github.com/daylerees/colour-schemes/master/screenshots/goldfish.png)
+
+##### Iceberg
+![](https://raw.github.com/daylerees/colour-schemes/master/screenshots/iceberg.png)
 
 ##### Install through Package Control
 
