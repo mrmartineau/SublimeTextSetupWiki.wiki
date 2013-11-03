@@ -15,11 +15,18 @@ Emmet (previously known as Zen Coding) is a web-developer’s toolkit that can g
 ***
 
 # [SublimeLinter](http://github.com/Kronuz/SublimeLinter)
-By [Germán M. Bravo](http://github.com/Kronuz/) - **Install through Package Control**
+By [Germán M. Bravo](http://github.com/Kronuz/) - **Install through Package Control** **Only for ST2**
 
 Inline lint highlighting for the Sublime Text 2 editor. **You're gonna want to disable the CSS Linting so copy any modified settings to `User/SublimeLinter.sublime-settings`**.
 
 [View/Download my settings](https://github.com/mrmartineau/SublimeTextSetup/blob/master/User/SublimeLinter.sublime-settings)
+
+***
+
+# [JavaScript & NodeJS Snippets](https://github.com/zenorocha/sublime-snippets-js)
+By [Zeno Rocha](https://github.com/zenorocha) - **Install through Package Control**
+
+Lots of javascript snippets.
 
 ***
 
@@ -51,6 +58,13 @@ SCSS syntax highlighting for Sublime Text 2
 
 ***
 
+# [Sass Snippets](https://github.com/mrmartineau/SASS-Snippets)
+By [Zander Martineau](https://github.com/mrmartineau) - **Install through Package Control**
+
+A collection of Sublime Text 2 snippets & functions to be used with SASS. Most snippets are to be used specifically with .scss
+
+***
+
 # [Nettuts+ Fetch](http://net.tutsplus.com/articles/news/introducing-nettuts-fetch/)
 By [Nettuts+](http://net.tutsplus.com/) - **Install through Package Control**
 
@@ -65,36 +79,10 @@ Type `fetch` into Command palette
 
 ***
 
-# [Placeholders](https://github.com/mrmartineau/Placeholders)
-By [Zander Martineau](http://martineau.tv) - **Install through Package Control**
-
-Placeholder HTML & content (lorem ipsum) package for Sublime Text 2. Browse [the repository](https://github.com/mrmartineau/Placeholders) to see what snippets are included, usually the tabtrigger is the name of the snippet.
-
-***
-
-# [Prefixr](http://wbond.net/sublime_packages/prefixr)
-By [Will Bond](http://wbond.net/) - **Install through Package Control**
-
-Cross-browser CSS3 in seconds. This package runs CSS through the Prefixr.com API. [Nettuts+ introduction to Prefixr](http://net.tutsplus.com/articles/news/cross-browser-css-in-seconds-with-prefixr/)
-
-***
-
 # [ColorHighlighter](https://github.com/Monnoroch/ColorHighlighter)
-By [Monnoroch](https://github.com/Monnoroch/) - **Install through Package Control**
+By [Monnoroch](https://github.com/Monnoroch/) - **Install through Package Control** **Only for ST2**
 
-ColorHighlighter underlays selected hexadecimal colorcodes (like "#FFFFFF") with their real color.
-
-***
-
-# [CSS Comb](http://csscomb.com)
-
-A tool for sorting CSS properties in specific order. This is really useful if you prefer to sort your CSS properties not alphabetically but by group.
-
-***
-
-# [Sublime Grunt](https://github.com/tvooo/sublime-grunt)
-
-A Grunt plugin for Sublime Text. It expects to find a Grunt file (`grunt.js`) in an open folder. It displays a list of available Grunt tasks out of this grunt file. If it finds more than one, it first provides a list for selection.
+ColorHighlighter underlays selected hexadecimal color codes (like "#FFFFFF") with their real color.
 
 ***
 
