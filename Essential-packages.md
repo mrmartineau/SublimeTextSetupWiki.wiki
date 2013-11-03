@@ -6,7 +6,7 @@ By [Will Bond](http://wbond.net/)
 A full-featured package manager that helps discovering, installing, updating and removing packages for Sublime Text. It features an automatic upgrader and supports GitHub, BitBucket and a full channel/repository system.
 
 ### Package Control Installation
-The simplest method of installation is through the Sublime Text console. The console is accessed via the **ctrl+`** shortcut or the `View > Show Console` menu. Once open, paste the appropriate Python code for your version of Sublime Text into the console from https://sublime.wbond.net/installation 
+The simplest method of installation is through the Sublime Text console. The console is accessed via the ``ctrl+` `` shortcut or the `View > Show Console` menu. Once open, paste the appropriate Python code for your version of Sublime Text into the console from https://sublime.wbond.net/installation 
 
 ##### Sublime Text 2
 ```python
