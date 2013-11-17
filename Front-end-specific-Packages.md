@@ -44,24 +44,24 @@ Add HTML5 syntax mode & snippets to ST2. Browse [the repository](https://github.
 
 ***
 
-# [LESS](https://github.com/danro/LESS-sublime)
-By [Dan Rogers](http://danro.net) - **Install through Package Control**
+# [Syntax Highlighting for Sass](https://github.com/P233/Syntax-highlighting-for-Sass)
+By [Peiwen Lu](https://github.com/P233) - **Install through Package Control**
 
-LESS syntax highlighting for Sublime Text 2
-
-***
-
-# [SCSS](https://github.com/kuroir/SCSS.tmbundle/tree/SublimeText2)
-By [Mario "Kuroir" Ricalde](https://github.com/kuroir) - **Install through Package Control**
-
-SCSS syntax highlighting for Sublime Text 2
+Sass and SCSS syntax highlighting for Sublime Text
 
 ***
 
 # [Sass Snippets](https://github.com/mrmartineau/SASS-Snippets)
 By [Zander Martineau](https://github.com/mrmartineau) - **Install through Package Control**
 
-A collection of Sublime Text 2 snippets & functions to be used with SASS. Most snippets are to be used specifically with .scss
+A collection of Sublime Text snippets & functions to be used with SASS. Most snippets are to be used specifically with .scss
+
+***
+
+# [LESS](https://github.com/danro/LESS-sublime)
+By [Dan Rogers](http://danro.net) - **Install through Package Control**
+
+LESS syntax highlighting for Sublime Text
 
 ***
 
