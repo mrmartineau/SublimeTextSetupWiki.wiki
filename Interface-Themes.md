@@ -30,6 +30,19 @@ Custom theme settings can be found [here](https://github.com/buymeasoda/soda-the
 
 ***
 
+# [Spacegray Theme](http://kkga.github.io/spacegray/)
+By [Gadzhi Kharkharov](https://github.com/kkga)
+
+Custom theme settings can be found [here](https://github.com/kkga/spacegray#readme)
+
+![](https://github.com/kkga/spacegray/raw/master/Spacegray.png)
+
+Spacegray works best and comes with [Base16 Ocean](http://chriskempson.github.io/base16/#ocean) color scheme by Chris Kempson.
+
+##### Install through Package Control
+
+***
+
 # [Flatland](https://github.com/thinkpixellab/flatland)
 By [Pixel Lab](https://github.com/thinkpixellab/)
 
