@@ -17,8 +17,23 @@ By [Chris kempson](https://github.com/chriskempson/)
 # [Solarized](http://ethanschoonover.com/solarized)
 By [Ethan Schoonover](http://ethanschoonover.com/)
 
-#### Theme
+##### Theme
 ![](http://ethanschoonover.com/solarized/img/solarized-vim.png)
+
+##### Install through Package Control
+
+***
+
+# [Base16](http://chriskempson.github.io/base16/)
+By [Chris kempson](https://github.com/chriskempson/)
+
+##### Ocean
+![](http://cl.ly/T6Yg/Screen%20Shot%202013-12-26%20at%2010.52.54.png)
+
+##### Default
+![](http://cl.ly/T6Ji/Screen%20Shot%202013-12-26%20at%2010.53.35.png)
+
+View the site for many more
 
 ##### Install through Package Control
 
