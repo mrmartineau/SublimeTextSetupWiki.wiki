@@ -2,11 +2,11 @@
 #### Start with the [essential packages](https://github.com/mrmartineau/SublimeTextSetup/wiki/Essential-packages), you will definitely want to install Package Control (so that installing other plugins are much easier), then browse through the other guides.
 
 Package types:
+* [General Sublime Text resources and info](https://github.com/mrmartineau/SublimeTextSetup/wiki/General-Sublime-Text-resources-and-info)
 * [Essential packages](https://github.com/mrmartineau/SublimeTextSetup/wiki/Essential-packages)
 * [General programming packages](https://github.com/mrmartineau/SublimeTextSetup/wiki/General-programming-packages)
 * [Front end specific Packages](https://github.com/mrmartineau/SublimeTextSetup/wiki/Front-end-specific-Packages)
 * [Source control and FTP packages](https://github.com/mrmartineau/SublimeTextSetup/wiki/Source-control-and-FTP-packages)
-* [General Sublime Text resources and info](https://github.com/mrmartineau/SublimeTextSetup/wiki/General-Sublime-Text-resources-and-info)
 * [Colour Schemes](https://github.com/mrmartineau/SublimeTextSetup/wiki/Colour-Schemes)
 * [Interface Themes](https://github.com/mrmartineau/SublimeTextSetup/wiki/Interface-Themes)
 
