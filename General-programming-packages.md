@@ -77,13 +77,7 @@ Create new Gists from selected text & print existing Gists from Github.com. [Net
 
 
 #### Installation options
-If you're using OS X and have a keychain entry for github.com, no configuration is needed. Otherwise, copy the `Gist.sublime-settings` file from Packages/Gist to Packages/User sub-directory and edit:
-
-`"username": ""` You need to enter your GitHub username here
-
-`"password": ""` You need to enter your GitHub password here
-
-`"https_proxy": http://user:pass@proxy:port` You can enter https proxy here. Format: "http://user:pass@proxy:port"
+See [here](https://github.com/condemil/Gist#generating-access-token) for setup instructions.
 
 ***
 
