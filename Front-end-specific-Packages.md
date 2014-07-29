@@ -33,7 +33,7 @@ Lots of javascript snippets.
 # [jQuery](https://github.com/SublimeText/jQuery)
 By [Zander Martineau](http://martineau.tv) - **Install through Package Control**
 
-This package helps with the jQuery API. Browse [the repository](https://github.com/SublimeText/jQuery) to see what snippets are included, usually the tabtrigger is the name of the snippet.
+This package provides snippets for most of jQuery's methods making the API even easier to use. Browse [the repository](https://github.com/SublimeText/jQuery) to see what snippets are included, usually the tabtrigger is the name of the snippet.
 
 ***
 
