@@ -22,9 +22,9 @@ By [Ian Hill](https://github.com/buymeasoda)
 Custom theme settings can be found [here](https://github.com/buymeasoda/soda-theme#activating-the-theme)
 
 ##### Light theme
-![](https://a248.e.akamai.net/camo.github.com/092b029ad05a780ed38533c48e473e903ea7ce65/687474703a2f2f6275796d6561736f64612e6769746875622e636f6d2f736f64612d7468656d652f696d616765732f73637265656e73686f74732f736f64612d322d6c696768742d7468656d652e706e673f763d34)
+![](http://buymeasoda.github.io/soda-theme/images/soda-light-screenshot.png)
 ##### Dark theme
-![](https://a248.e.akamai.net/camo.github.com/39feeec102d65ccd7a5b7d10bcf3acc674c8705b/687474703a2f2f6275796d6561736f64612e6769746875622e636f6d2f736f64612d7468656d652f696d616765732f73637265656e73686f74732f736f64612d322d6461726b2d7468656d652e706e673f763d32)
+![](http://buymeasoda.github.io/soda-theme/images/soda-dark-screenshot.png)
 
 ##### Install through Package Control
 
