@@ -80,6 +80,13 @@ Type `fetch` into Command palette
 ***
 
 # [ColorHighlighter](https://github.com/Monnoroch/ColorHighlighter)
-By [Monnoroch](https://github.com/Monnoroch/) - **Install through Package Control** **Only for ST2**
+By [Monnoroch](https://github.com/Monnoroch/) - **Install through Package Control**
 
 ColorHighlighter underlays selected hexadecimal color codes (like "#FFFFFF") with their real color.
+
+***
+
+# [SassBeautify](https://github.com/badsyntax/SassBeautify)
+By [badsyntax](https://github.com/badsyntax/) - **Install through Package Control**
+
+![](https://camo.githubusercontent.com/b25506055d07648d079cdc146d490fad2544e5ac/68747470733a2f2f7261772e6769746875622e636f6d2f62616473796e7461782f5361737342656175746966792f6d61737465722f6173736574732f73637265656e73686f742e706e67)
